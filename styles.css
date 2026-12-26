@@ -86,3 +86,49 @@
 @media(max-width:850px){.pace{padding:17px}.pace-grid{grid-template-columns:1fr}.pace-forecast-date{font-size:25px}.pace-deadlines{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
 @media(max-width:500px){.pace{padding:13px}.pace-header h2{font-size:20px}.pace-header p{font-size:12px}.pace-header{gap:8px;margin-bottom:13px}.pace-main,.pace-forecast{padding:13px}.pace-metrics{grid-template-columns:1fr 1fr}.pace-metrics>div:last-child{grid-column:1/-1}.pace-metrics strong{font-size:21px}.pace-deadlines{grid-template-columns:1fr}.pace-action{flex-direction:column;align-items:stretch}.pace-action button{width:100%}}
 @media(prefers-reduced-motion:reduce){.pace-track span{transition:none}}
+
+/* v3.4 · Memoria adaptativa, simulacro y agenda de recuperación. */
+.learn-card{margin:0 0 17px;padding:19px}
+.learn-card .section-title{align-items:flex-start;flex-wrap:wrap;gap:10px}
+.learn-card .section-title h2{margin-bottom:3px}
+.learn-card .section-title p{font-size:12px}
+.learn-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.learn-metric{padding:14px;border:1px solid #dbe9ec;border-radius:12px;background:#f6fafb;display:flex;flex-direction:column;gap:6px;min-width:0}
+.learn-metric>span{font-size:12px;font-weight:700;color:#577483}
+.learn-metric>strong{font-size:clamp(19px,2.8vw,32px);letter-spacing:-.8px;color:#0d6875;line-height:1.15;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.learn-metric>small{font-size:11px;color:#607b88;line-height:1.4}
+.learn-action{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 14px;margin-top:12px;background:#eaf7f4;border:1px solid #d5ebe4;border-radius:11px;color:#245b57}
+.learn-action b{font-size:14px}.learn-action p{font-size:13px;margin-top:3px}.learn-action button{flex-shrink:0;white-space:nowrap}
+.chapter-memory{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;background:#f5fafb;border:1px solid #dae9ed;padding:10px;margin:10px 0;border-radius:10px}
+.chapter-memory span{display:flex;flex-direction:column;gap:2px;min-width:0;font-size:11px;color:#5a7686;line-height:1.35}
+.chapter-memory b{font-size:14px;color:#256577;overflow-wrap:anywhere}
+.chapter-group{border:1px solid #dce7ec;border-radius:10px;margin:7px 0;overflow:hidden}
+.chapter-group>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:12px 14px;cursor:pointer;background:#f6fafd;gap:10px}
+.chapter-group>summary::-webkit-details-marker{display:none}
+.chapter-group>summary:before{content:'›';color:#147e87;font-size:19px;font-weight:700;flex-shrink:0}
+.chapter-group[open]>summary:before{transform:rotate(90deg)}
+.chapter-group>summary>span:first-of-type{flex:1;min-width:0}
+.chapter-group>summary strong{display:block;color:#21475a;font-size:14px;overflow-wrap:anywhere}
+.chapter-group>summary small{display:block;color:#6b8190;font-size:11px;margin-top:2px}
+.chapter-summary-score{font-size:18px;font-weight:800;color:#147181;white-space:nowrap}
+.chapter-rows{padding:0 12px;background:#fff}
+.chapter-row{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,.7fr) minmax(0,.7fr) minmax(0,.5fr) auto;gap:10px;align-items:center;padding:11px 2px;border-top:1px solid #e7edf1;font-size:13px}
+.chapter-row:first-child{border:0}
+.chapter-row>div>b{display:block;color:#204958;overflow-wrap:anywhere}
+.chapter-row>div small{font-size:11px;color:#6b8292;display:block;line-height:1.4}
+.chapter-row .btn{font-size:12px;padding:8px 10px}
+.switch-label{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:#176779;white-space:nowrap;padding:6px 9px;border:1px solid #cde3e8;border-radius:10px;background:#f1f9fa;cursor:pointer}
+.switch-label input{width:20px;height:20px;margin:0;accent-color:#087e93}
+.replan-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.replan-row>div{padding:11px;border:1px solid #dce8ef;background:#f7fbfd;border-radius:10px;min-width:0;display:flex;flex-direction:column;gap:4px}
+.replan-row small{font-size:11px;color:#567283;line-height:1.4}.replan-row strong{font-size:24px;color:#23556a;font-variant-numeric:tabular-nums}
+.timed-panel{background:linear-gradient(110deg,#f0faf9,#fff);border-color:#cde8e5;display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap}.timed-panel>div{flex:1 1 240px}.timed-panel p{margin-top:6px}.timed-panel button{flex-shrink:0}
+.exam-clock{font-size:21px;font-weight:800;font-variant-numeric:tabular-nums;color:#117184;background:#e5f3f5;border:1px solid #c9e6ea;border-radius:10px;padding:7px 11px;min-width:76px;text-align:center}
+.exam-clock.urgent{background:#fff0ef;color:#a93f38;border-color:#f4cbc7}
+.exam-actions{display:flex;gap:9px;justify-content:space-between;flex-wrap:wrap;border-top:1px solid #e4edf2;margin-top:14px;padding-top:11px}
+.exam-result-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:12px 0}
+.exam-result-meta span{padding:7px 10px;border-radius:8px;background:#edf6f8;font-size:12px;color:#376677}
+@media(max-width:700px){.learn-card{padding:14px}.learn-metrics{grid-template-columns:1fr 1fr}.learn-metric:first-child{grid-column:1/-1}.chapter-memory{grid-template-columns:1fr 1fr}.chapter-row{grid-template-columns:1fr 1fr 1fr}.chapter-row>div:first-child{grid-column:1/-1}.chapter-row .btn{grid-column:1/-1;justify-self:stretch}.timed-panel button{width:100%}.replan-row strong{font-size:21px}}
+@media(max-width:480px){.learn-action{flex-direction:column;align-items:stretch}.learn-action .btn{width:100%}.learn-metric{padding:11px}.replan-row{grid-template-columns:1fr 1fr}.replan-row>div:last-child{grid-column:1/-1}.chapter-group>summary{padding:10px}.exam-clock{font-size:18px;padding:6px 9px;min-width:62px}}
+.active-exam-banner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 16px;padding:12px 14px;background:#edf8f8;border:1px solid #bcdde0;border-radius:12px;color:#225e69;font-size:13px}
+.active-exam-banner button{font-variant-numeric:tabular-nums}
