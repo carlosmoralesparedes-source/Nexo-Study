@@ -1,8 +1,8 @@
 // PWA portable: funciona en la raíz o en un subdirectorio de GitHub Pages.
 const PREFIX='nexo-study-cache-'+self.registration.scope+'-';
-const CACHE=PREFIX+'v3.0.0';
+const CACHE=PREFIX+'v3.1.0';
 const FILES=['./','./index.html','./styles.css','./data.js','./portions.js','./question-extra.js','./app.js','./manifest.webmanifest','./icon192.png','./icon512.png'];
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
+self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith(PREFIX)&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{
  const req=event.request;
