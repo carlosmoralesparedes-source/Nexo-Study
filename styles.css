@@ -211,3 +211,19 @@
 .topic-fold[open] .topic-summary{border-bottom:1px solid #e3edf4;border-radius:14px 14px 0 0;background:#f9fcfd}
 .topic-fold-body{padding:16px}
 @media(max-width:600px){.topic-summary{padding:12px;gap:6px}.topic-summary h3{font-size:16px}.topic-summary-end{flex-direction:column;gap:6px;align-items:flex-end}.topic-fold-body{padding:12px}.topic-list-header .btn{font-size:12px}}
+
+/* Nexo Study 3.6: cobertura personalizada y archivo histórico */
+.coverage-card{margin-bottom:16px}
+.coverage-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
+.coverage-item{border:1px solid #dce7ef;background:#f9fcfd;border-radius:12px;padding:14px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.coverage-item h3{font-size:16px;color:#18435a}
+.coverage-item p{line-height:1.5}
+.coverage-item .row{gap:6px;margin-top:auto}
+.coverage-item .btn{font-size:12px;text-align:left;white-space:normal}
+.replacement-note{padding:10px 12px;margin-top:10px;border-radius:9px;background:#e8f5ef;border:1px solid #d1e7dc;color:#236646}
+.replacement-note strong{font-size:13px}.replacement-note p{font-size:12px;color:#306c57;line-height:1.5;margin:4px 0 0}
+.archive-card{margin:16px 0}
+.archive-reading{border:1px solid #dce7ef;border-radius:10px;padding:12px;margin:9px 0;display:flex;flex-direction:column;gap:7px}
+.archive-reading p{line-height:1.45}.archive-reading .btn{align-self:flex-start;white-space:normal;text-align:left}
+.archive-notes{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:600px){.coverage-grid{grid-template-columns:1fr}.archive-card .lineitem{flex-wrap:wrap}}
